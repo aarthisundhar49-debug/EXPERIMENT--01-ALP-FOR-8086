@@ -206,6 +206,8 @@ ret
 
 ## Output
 <img width="887" height="595" alt="image" src="https://github.com/user-attachments/assets/4dfbc05a-dd72-470b-82aa-59131b1c9a4e" />
+## hand calculation:
+<img width="480" height="710" alt="image" src="https://github.com/user-attachments/assets/65e24921-5f03-42a0-9851-67fe76a4f847" />
 
 
 ## Result :
